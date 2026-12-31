@@ -1,0 +1,13 @@
+{
+  "line_method": "Ink Centerline",
+  "threshold": 110,
+  "thickness": 0.7,
+  "clean": 0.1,
+  "font_size": 16,
+  "thin_method": "K3M",
+  "mesh_enabled": false,
+  "detail_budget": 1.0,
+  "y_tolerance": 0,
+  "feature_mode": "끄기",
+  "feature_preprocess": "끄기"
+}
